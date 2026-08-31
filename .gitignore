@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+movies_report.json
+tdbcp/
